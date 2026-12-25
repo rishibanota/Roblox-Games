@@ -21,6 +21,7 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 | Game | Roblox link |
 | --- | --- |
+| 🌊 BEFORE THE TIDE | https://www.roblox.com/games/96485771466078 |
 | 😱 IMPOSSIBLE TOUGH OBBY! [100 LEVELS] 🧗 | https://www.roblox.com/join/bpx1o |
 | 😱 SURVIVE THE LAVA TOWER! [99% FAIL] 🌋 | https://www.roblox.com/join/8vzji |
 | 🚜 FRUIT HARVEST FARM SIMULATOR! [TYCOON] 🌱 | https://www.roblox.com/join/d79ia |
@@ -35,7 +36,7 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 ## What is automated
 
-The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The publisher checks that titles and Roblox join URLs are present and unique before sending. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. A second workflow routes newly opened `bug` and `enhancement` issues to matching Discord channels.
+The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The publisher checks that titles and Roblox game or join URLs are present and unique before sending. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. A second workflow routes newly opened `bug` and `enhancement` issues to matching Discord channels.
 
 ### One-time setup (completed)
 
@@ -48,7 +49,7 @@ If you regenerate the Discord webhook, replace the GitHub Actions secret with th
 1. Publish the Roblox experience and copy its current share link.
 2. Add or edit one row in the `🎮 Play the games` table in the repository `README.md`. Keep the title in column one and make the final column a link, for example:
 
-   `| 🆕 MY NEW GAME | Genre · Tags | Short description | [Play on Roblox →](https://www.roblox.com/join/yourcode) |`
+   `| 🆕 MY NEW GAME | Genre · Tags | Short description | [Play on Roblox →](https://www.roblox.com/games/1234567890) |` (or `https://www.roblox.com/join/yourcode`)
 
 3. Commit the README change to `main`. GitHub Actions posts the refreshed full list to `#roblox-links` automatically.
 4. In Creator Dashboard for that experience, add the Discord social link `https://discord.gg/hSuH2Agbsn` with title `Rishi Games Discord`.

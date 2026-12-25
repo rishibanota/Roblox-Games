@@ -12,6 +12,9 @@ from pathlib import Path
 
 TABLE_HEADING = "🎮 Play the games"
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https://www\.roblox\.com/[^)]+)\)")
+VALID_ROBLOX_URL_RE = re.compile(
+    r"^https://www\.roblox\.com/(?:join/[^/\s?#]+|games/\d+(?:/[^\s?#]*)?)(?:[/?#].*)?$"
+)
 
 
 def read_games(markdown: str) -> list[tuple[str, str]]:
@@ -40,8 +43,8 @@ def read_games(markdown: str) -> list[tuple[str, str]]:
         raise ValueError("No linked Roblox game rows found in the README table")
     titles = [title.casefold() for title, _ in games]
     urls = [url for _, url in games]
-    if any(not title or not url.startswith("https://www.roblox.com/join/") for title, url in games):
-        raise ValueError("Every game row must have a title and a Roblox join link")
+    if any(not title or not VALID_ROBLOX_URL_RE.match(url) for title, url in games):
+        raise ValueError("Every game row must have a title and a valid Roblox game or join link")
     if len(titles) != len(set(titles)):
         raise ValueError("Duplicate game titles found in the README table")
     if len(urls) != len(set(urls)):
