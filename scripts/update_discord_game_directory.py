@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Post the game table from README.md to a Discord webhook."""
+"""Publish or update the README game directory through a Discord webhook."""
 from __future__ import annotations
 
 import json
@@ -47,6 +47,7 @@ def main() -> int:
         print("DISCORD_ROBLOX_WEBHOOK is missing or invalid", file=sys.stderr)
         return 2
 
+    message_id = os.environ.get("DISCORD_ROBLOX_MESSAGE_ID", "").strip()
     games = read_games(Path("README.md").read_text(encoding="utf-8-sig"))
     lines = ["🎮 **All public Roblox games**", "Current list from the Roblox-Games README:", ""]
     for title, url in games:
@@ -56,17 +57,31 @@ def main() -> int:
     if len(content) > 1900:
         raise ValueError(f"Discord post is {len(content)} characters; split the directory into multiple posts")
 
+    endpoint = webhook.rstrip("/")
+    if message_id:
+        endpoint += f"/messages/{message_id}"
+        method = "PATCH"
+        result_text = f"Updated the directory with {len(games)} game links"
+    else:
+        endpoint += "?wait=true"
+        method = "POST"
+        result_text = f"Posted {len(games)} game links"
+
     request = urllib.request.Request(
-        webhook + "?wait=true",
-        data=json.dumps({"content": content}, ensure_ascii=False).encode("utf-8"),
+        endpoint,
+        data=json.dumps({"content": content, "allowed_mentions": {"parse": []}}, ensure_ascii=False).encode("utf-8"),
         headers={"Content-Type": "application/json", "User-Agent": "RobloxGamesDirectory/1.0"},
-        method="POST",
+        method=method,
     )
     try:
         with urllib.request.urlopen(request, timeout=25) as response:
-            print(f"Discord accepted {len(games)} game links (HTTP {response.status}).")
+            print(f"Discord accepted: {result_text} (HTTP {response.status}).")
     except urllib.error.HTTPError as exc:
-        print(f"Discord webhook failed with HTTP {exc.code}: {exc.read().decode('utf-8', 'replace')}", file=sys.stderr)
+        detail = exc.read().decode("utf-8", "replace")
+        if exc.code == 404 and message_id:
+            print("Saved directory message is missing. Update DISCORD_ROBLOX_MESSAGE_ID to a current message ID.", file=sys.stderr)
+        else:
+            print(f"Discord webhook failed with HTTP {exc.code}: {detail}", file=sys.stderr)
         return 1
     except urllib.error.URLError as exc:
         print(f"Could not reach Discord: {exc}", file=sys.stderr)

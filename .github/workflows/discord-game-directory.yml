@@ -21,4 +21,5 @@ jobs:
       - name: Post current game links to Discord
         env:
           DISCORD_ROBLOX_WEBHOOK: ${{ secrets.DISCORD_ROBLOX_WEBHOOK }}
+          DISCORD_ROBLOX_MESSAGE_ID: ${{ vars.DISCORD_ROBLOX_MESSAGE_ID }}
         run: python3 scripts/update_discord_game_directory.py
