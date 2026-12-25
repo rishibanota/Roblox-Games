@@ -12,6 +12,7 @@ This guide records the current Rishi Games Discord and the repeatable steps for 
 - Voice: `Lobby`, `Gaming`, `playtest-lobby`
 - Bots: Carl-bot (moderation/role automation) and Bloxlink (Roblox account linking/verification). Review their role permissions in Discord periodically; Bloxlink was not granted broad server administration permissions.
 - GitHub Issues has structured bug-report and game-suggestion forms, so players can leave useful reports even while you are offline: https://github.com/rishibanota/Roblox-Games/issues/new/choose
+- New issues from those forms are routed by GitHub Actions to `#bug-reports` or `#suggestions` based on their labels.
 - A Discord invite social link was added to the Roblox Creator Dashboard experiences that were visible during setup. When publishing a new experience, add the same Discord social link there too.
 
 ## Public games currently listed
@@ -34,7 +35,7 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 ## What is automated
 
-The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The publisher checks that titles and Roblox join URLs are present and unique before sending. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. The workflow passed live delivery checks.
+The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The publisher checks that titles and Roblox join URLs are present and unique before sending. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. A second workflow routes newly opened `bug` and `enhancement` issues to matching Discord channels.
 
 ### One-time setup (completed)
 
