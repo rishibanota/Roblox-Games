@@ -33,17 +33,13 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 ## What is automated
 
-The GitHub Actions workflow and publisher script are now committed to `main` in `rishibanota/Roblox-Games`. When the public game table changes on `main`, the workflow runs `scripts/update_discord_game_directory.py` and posts the latest table to the Discord webhook for `#roblox-links`. It also supports a manual run from the GitHub Actions page. GitHub hosts the workflow, so it can run while you are offline. The publisher cannot post until the one-time `DISCORD_ROBLOX_WEBHOOK` secret is set.
+The GitHub Actions workflow and publisher script are now committed to `main` in `rishibanota/Roblox-Games`. When the public game table changes on `main`, the workflow runs `scripts/update_discord_game_directory.py` and posts the latest table to the Discord webhook for `#roblox-links`. It also supports a manual run from the GitHub Actions page. GitHub hosts the workflow, so it can run while you are offline. The one-time `DISCORD_ROBLOX_WEBHOOK` secret is set, and a manual GitHub Actions run completed successfully on 2026-12-25. The workflow is active.
 
-### One-time setup required
+### One-time setup (completed)
 
-1. Copy `.github/workflows/discord-game-directory.yml` and `scripts/update_discord_game_directory.py` into the `rishibanota/Roblox-Games` repository, preserving these paths, then commit them to `main`.
-2. In Discord, open **Server Settings → Integrations → Webhooks → New Webhook**, choose `#roblox-links`, and copy its URL. Treat the URL as a password; do not put it in a file or message.
-3. In GitHub, open the repository **Settings → Secrets and variables → Actions → New repository secret**. Name it `DISCORD_ROBLOX_WEBHOOK` and paste the webhook URL as its value.
-4. In GitHub **Settings → Actions → General**, allow repository workflows to run. The workflow only needs read access to repository contents.
-5. Run the workflow once manually from **Actions → Update Discord Roblox game directory → Run workflow**. Confirm the latest list appears in `#roblox-links`.
+The workflow and publisher script are committed to `main`, the Discord webhook is stored in GitHub as `DISCORD_ROBLOX_WEBHOOK`, and a manual Actions run completed successfully. No Discord window is needed for routine directory updates.
 
-The secret cannot be safely supplied by this guide or committed into the public repository. Until the secret is added, the current Discord directory remains a manually posted snapshot; after setup, edits to the README game table trigger the update automatically.
+If you ever delete or regenerate the Discord webhook, replace the GitHub Actions secret with the new URL. Keep the URL out of repository files and public messages. The workflow can post without Discord open. It currently publishes a new full directory message for each relevant README change; it does not edit or replace older posts.
 
 ## Adding or changing a game later
 

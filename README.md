@@ -4,6 +4,8 @@
 
 [![Roblox Profile](https://img.shields.io/badge/Roblox-Visit%20my%20profile-00A2FF?logo=roblox&logoColor=white)](https://www.roblox.com/users/2887606723/profile/)
 
+[Join the Rishi Games Discord](https://discord.gg/hSuH2Agbsn) — game links, support, clips, suggestions, and playtest meetups.
+
 ## 🎮 Play the games
 
 | Game | Genre | What to expect | Play |
