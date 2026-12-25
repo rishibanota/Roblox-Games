@@ -1,4 +1,4 @@
-﻿name: Update Discord Roblox game directory
+name: Update Discord Roblox game directory
 
 on:
   push:
@@ -22,4 +22,3 @@ jobs:
         env:
           DISCORD_ROBLOX_WEBHOOK: ${{ secrets.DISCORD_ROBLOX_WEBHOOK }}
         run: python3 scripts/update_discord_game_directory.py
-
