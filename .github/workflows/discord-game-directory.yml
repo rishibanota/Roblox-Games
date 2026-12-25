@@ -1,4 +1,4 @@
-name: Update Discord Roblox game directory
+﻿name: Update Discord Roblox game directory
 
 on:
   push:
@@ -17,8 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
       - name: Post current game links to Discord
         env:
           DISCORD_ROBLOX_WEBHOOK: ${{ secrets.DISCORD_ROBLOX_WEBHOOK }}
         run: python3 scripts/update_discord_game_directory.py
+
