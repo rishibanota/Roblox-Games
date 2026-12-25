@@ -10,6 +10,7 @@
 
 | Game | Genre | What to expect | Play |
 | --- | --- | --- | --- |
+| **🌊 BEFORE THE TIDE** | Adventure · Salvage · Survival | Outrun the rising tide! Dive through 3 sunken depths, collect 20 handcrafted Blender Codex relics, trade with the Squid Shopkeeper, chase rare red-beam drops, and survive dynamic weather tides (including 2.5× Blood Tide). | [Play on Roblox →](https://www.roblox.com/games/96485771466078) |
 | **😱 IMPOSSIBLE TOUGH OBBY! [100 LEVELS] 🧗** | Obby · Parkour · Runner | Take on 100 increasingly tough levels, tricky jumps, moving platforms, power-ups, rebirths, leaderboards, and an epic final robot boss. | [Play on Roblox →](https://www.roblox.com/join/bpx1o) |
 | **😱 SURVIVE THE LAVA TOWER! [99% FAIL] 🌋** | Puzzle · Trivia · Survival | Solve math questions fast to stack blocks higher and escape the rising magma. Face scaling puzzles every 50 levels and aim for the top! | [Play on Roblox →](https://www.roblox.com/join/8vzji) |
 | **🚜 FRUIT HARVEST FARM SIMULATOR! [TYCOON] 🌱** | Tycoon · Simulator · Farming | Catch falling fruits, unlock 7 exotic biomes, reinvest profits into auto-collectors, and build the richest fruit harvest empire. | [Play on Roblox →](https://www.roblox.com/join/d79ia) |
@@ -23,6 +24,11 @@
 | **🏆 Ganpati Seva 🐘🪔** | Cultural · Devotional · Adventure | Celebrate the spirit of Ganesh Chaturthi! Participate in temple seva, earn modak rewards, perform aarti, and explore vibrant festivities. | [Play on Roblox →](https://www.roblox.com/join/n4hig) |
 
 ## ⭐ Featured experiences
+
+### 🌊 BEFORE THE TIDE
+An atmospheric golden-hour Roblox treasure-diving & salvage adventure. When low tide drains the fjord, sprint through three descending depths (*Shallow Shelf*, *Kelp Basin*, and *Deep Abyss*), haul 20 handcrafted Blender Codex relics back to the Sell Crane, upgrade at Harbor Gear with our Squid Shopkeeper, chase exclusive rare red-beam drops every 5–10 minutes, and outrun the rising sea!
+
+[**▶ Play Before the Tide**](https://www.roblox.com/games/96485771466078)
 
 ### 😱 IMPOSSIBLE TOUGH OBBY! [100 LEVELS] 🧗
 A Roblox parkour challenge for players who enjoy difficult obbies, tower races, speedruns, and competitive leaderboards. Climb through 100 levels, master obstacle courses, defeat the final robot boss, collect auras, and aim for the top.
@@ -46,6 +52,7 @@ A high-speed cart racing survival experience. Pick your cart, weave through haza
 
 ## 🕹️ Find your next challenge
 
+- **Looking for treasure diving or coastal adventure?** Play [🌊 BEFORE THE TIDE](https://www.roblox.com/games/96485771466078).
 - **Love obbies and parkour?** Try [😱 IMPOSSIBLE TOUGH OBBY! [100 LEVELS] 🧗](https://www.roblox.com/join/bpx1o) or [✨ FLOATING CARPET OBBY! [130 STAGES] 🧞‍♂️](https://www.roblox.com/join/vjyn4).
 - **Want a brain challenge?** Play [😱 SURVIVE THE LAVA TOWER! [99% FAIL] 🌋](https://www.roblox.com/join/8vzji).
 - **Prefer progression & tycoon games?** Build up in [🚜 FRUIT HARVEST FARM SIMULATOR! [TYCOON] 🌱](https://www.roblox.com/join/d79ia), fight for items in [🎁 FREE UGC! [SLAP & BATTLE SIMULATOR] 💪](https://www.roblox.com/join/wzu9a), or race in [⚡ 7X SPEED RACE! [INFINITY ROAD] 🏃💨](https://www.roblox.com/join/ufqzj).
