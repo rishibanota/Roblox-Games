@@ -33,7 +33,7 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 ## What is automated
 
-The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. The workflow passed live delivery checks.
+The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The publisher checks that titles and Roblox join URLs are present and unique before sending. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. The workflow passed live delivery checks.
 
 ### One-time setup (completed)
 

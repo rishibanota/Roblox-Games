@@ -38,6 +38,14 @@ def read_games(markdown: str) -> list[tuple[str, str]]:
             games.append((title, match.group(2)))
     if not games:
         raise ValueError("No linked Roblox game rows found in the README table")
+    titles = [title.casefold() for title, _ in games]
+    urls = [url for _, url in games]
+    if any(not title or not url.startswith("https://www.roblox.com/join/") for title, url in games):
+        raise ValueError("Every game row must have a title and a Roblox join link")
+    if len(titles) != len(set(titles)):
+        raise ValueError("Duplicate game titles found in the README table")
+    if len(urls) != len(set(urls)):
+        raise ValueError("Duplicate Roblox links found in the README table")
     return games
 
 
@@ -49,10 +57,9 @@ def main() -> int:
 
     message_id = os.environ.get("DISCORD_ROBLOX_MESSAGE_ID", "").strip()
     games = read_games(Path("README.md").read_text(encoding="utf-8-sig"))
-    lines = ["🎮 **All public Roblox games**", "Current list from the Roblox-Games README:", ""]
-    for title, url in games:
-        lines.extend((f"**{title}**", url, ""))
-    lines.append("Add or edit a row in the README game table to refresh this directory.")
+    lines = [f"🎮 **Public Roblox games ({len(games)})**", ""]
+    lines.extend(f"• [{title}]({url})" for title, url in games)
+    lines.extend(("", "Updated automatically from the Roblox-Games README."))
     content = "\n".join(lines)
     if len(content) > 1900:
         raise ValueError(f"Discord post is {len(content)} characters; split the directory into multiple posts")
