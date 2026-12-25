@@ -33,13 +33,13 @@ These links came from the `rishibanota/Roblox-Games` README on 2026-12-25. Refre
 
 ## What is automated
 
-The GitHub Actions workflow and publisher script are now committed to `main` in `rishibanota/Roblox-Games`. When the public game table changes on `main`, the workflow runs `scripts/update_discord_game_directory.py` and posts the latest table to the Discord webhook for `#roblox-links`. It also supports a manual run from the GitHub Actions page. GitHub hosts the workflow, so it can run while you are offline. The one-time `DISCORD_ROBLOX_WEBHOOK` secret is set, and a manual GitHub Actions run completed successfully on 2026-12-25. The workflow is active.
+The GitHub Actions workflow and publisher script are committed to `main` in `rishibanota/Roblox-Games`. When the README game table changes on `main`, the workflow updates the saved directory message in `#roblox-links`; it does not create a new message each time. GitHub hosts the workflow, so it runs while you are offline. The webhook URL is stored in the `DISCORD_ROBLOX_WEBHOOK` secret, and the message ID is stored in the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. The workflow passed live delivery checks.
 
 ### One-time setup (completed)
 
-The workflow and publisher script are committed to `main`, the Discord webhook is stored in GitHub as `DISCORD_ROBLOX_WEBHOOK`, and a manual Actions run completed successfully. No Discord window is needed for routine directory updates.
+The workflow and publisher script are committed to `main`, the Discord webhook is stored as the `DISCORD_ROBLOX_WEBHOOK` secret, and the saved message ID is stored as the `DISCORD_ROBLOX_MESSAGE_ID` repository variable. No Discord window is needed for routine directory updates.
 
-If you ever delete or regenerate the Discord webhook, replace the GitHub Actions secret with the new URL. Keep the URL out of repository files and public messages. The workflow can post without Discord open. It currently publishes a new full directory message for each relevant README change; it does not edit or replace older posts.
+If you regenerate the Discord webhook, replace the GitHub Actions secret with the new URL. Keep the URL out of repository files and public messages. If the saved directory message is deleted, clear the `DISCORD_ROBLOX_MESSAGE_ID` repository variable and run the workflow once; it will post a replacement, and its message ID must then be saved in the variable.
 
 ## Adding or changing a game later
 
@@ -55,7 +55,7 @@ If you ever delete or regenerate the Discord webhook, replace the GitHub Actions
 ## Practical boundaries
 
 - GitHub Actions can update the Discord link directory when the README changes; it does not publish Roblox builds or change Creator Dashboard settings.
-- The GitHub webhook must be created once and stored as the repository secret. If it is rotated or deleted, update the secret.
+- The GitHub webhook URL is stored as a repository secret; never commit it to the public repository.
 - Discord webhooks post as a bot-style webhook and cannot answer questions, moderate users, or verify Roblox accounts. Keep Carl-bot and Bloxlink configured for those jobs.
 - Do not put bot tokens or webhook URLs in the public repository, README, or this guide.
 
