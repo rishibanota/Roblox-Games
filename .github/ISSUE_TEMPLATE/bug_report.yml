@@ -1,0 +1,52 @@
+name: Report a game bug
+description: Report a problem in one of the public Roblox experiences
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Which game?
+      description: Enter the game title or paste its Roblox link.
+      placeholder: Game title or Roblox link
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - PC
+        - Mobile
+        - Tablet
+        - Console
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem.
+      placeholder: 1. Open the game...\n2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or extra details
+      description: Optional. Do not include passwords, private messages, or personal information.
+    validations:
+      required: false

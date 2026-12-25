@@ -11,6 +11,7 @@ This guide records the current Rishi Games Discord and the repeatable steps for 
 - Community channels: `#general`, `#announcements`, `#support`, `#bug-reports`, `#suggestions`, `#off-topic`, `#clips-and-highlights`
 - Voice: `Lobby`, `Gaming`, `playtest-lobby`
 - Bots: Carl-bot (moderation/role automation) and Bloxlink (Roblox account linking/verification). Review their role permissions in Discord periodically; Bloxlink was not granted broad server administration permissions.
+- GitHub Issues has structured bug-report and game-suggestion forms, so players can leave useful reports even while you are offline: https://github.com/rishibanota/Roblox-Games/issues/new/choose
 - A Discord invite social link was added to the Roblox Creator Dashboard experiences that were visible during setup. When publishing a new experience, add the same Discord social link there too.
 
 ## Public games currently listed

@@ -59,7 +59,7 @@ This repository is a portfolio and directory for my Roblox games. Each game is l
 
 **Enjoyed a game?** Please consider giving it a favorite on Roblox and sharing it with friends — it helps more players discover these experiences.
 
-**Any issues or Feature to be added** Just open a *new* issue in the issue tab.
+Have a bug or an idea for a new feature? Open a structured [bug report or game suggestion](https://github.com/rishibanota/Roblox-Games/issues/new/choose). You can also join the [Rishi Games Discord](https://discord.gg/hSuH2Agbsn) for player discussion and support.
 
 **Want source code** mail me at -> rishibanota837@gmail.com
 ---

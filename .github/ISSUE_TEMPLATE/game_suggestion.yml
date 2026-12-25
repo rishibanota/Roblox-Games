@@ -1,0 +1,26 @@
+name: Suggest a game improvement
+description: Suggest a feature or improvement for a Roblox experience
+title: "[Suggestion]: "
+labels: [enhancement]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Which game?
+      description: Enter a game title or write "all games".
+      placeholder: Game title
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or change.
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: How would this help players?
+    validations:
+      required: false
